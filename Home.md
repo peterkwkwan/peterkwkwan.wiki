@@ -9,5 +9,5 @@ Below are some pointers on how to get familiar with our project & coding convent
 
 ------ 
 #### Dev hacks:
-- [💪 How to run ALL BE & FE projects in VSCode using a simple shortcut](https://github.com/BCWResearch/arkhia-dashboard-frontend/wiki/Start-all-FE-&-BE-projects-on-VSCode-Automatically)
+- [💪 How to run ALL BE & FE projects in VSCode using a simple shortcut](https://github.com/peterkwkwan/peterkwkwan/wiki/Running-all-projects)
 
