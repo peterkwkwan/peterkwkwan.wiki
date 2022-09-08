@@ -5,7 +5,7 @@ Below are some pointers on how to get familiar with our project & coding convent
 - 🌴 [Naming branches](https://github.com/peterkwkwan/peterkwkwan/wiki/Naming-Branches)
 - 📁 [Folder Structure](https://github.com/peterkwkwan/peterkwkwan/wiki/Folder-Structure)
 - 💎 [Imports / Exports](https://github.com/peterkwkwan/peterkwkwan/wiki/Imports---Exports)
-- 💅 [Styling, CSS & MUI]
+- 💅 [Styling, CSS & MUI](https://github.com/peterkwkwan/peterkwkwan/wiki/Styling,-CSS-&-MUI)
 
 ------ 
 #### Dev hacks:
