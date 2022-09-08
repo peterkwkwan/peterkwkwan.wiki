@@ -1,0 +1,13 @@
+Below are some pointers on how to get familiar with our project & coding conventions, along with some general tips.
+
+#### Coding Conventions:
+- 🏆 [Proper commits]()
+- 🌴 [Naming branches](
+- 📁 [Folder Structure](
+- 💎 [Imports / Exports](
+- 💅 [Styling, CSS & MUI]
+
+------ 
+#### Dev hacks:
+- [💪 How to run ALL BE & FE projects in VSCode using a simple shortcut](https://github.com/BCWResearch/arkhia-dashboard-frontend/wiki/Start-all-FE-&-BE-projects-on-VSCode-Automatically)
+
