@@ -1,7 +1,7 @@
 Below are some pointers on how to get familiar with our project & coding conventions, along with some general tips.
 
 #### Coding Conventions:
-- 🏆 [Proper commits]()
+- 🏆 [Proper commits](https://github.com/peterkwkwan/peterkwkwan/wiki/Commit-Convention)
 - 🌴 [Naming branches](
 - 📁 [Folder Structure](
 - 💎 [Imports / Exports](
