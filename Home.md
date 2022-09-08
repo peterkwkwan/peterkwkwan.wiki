@@ -4,7 +4,7 @@ Below are some pointers on how to get familiar with our project & coding convent
 - 🏆 [Proper commits](https://github.com/peterkwkwan/peterkwkwan/wiki/Commit-Convention)
 - 🌴 [Naming branches](https://github.com/peterkwkwan/peterkwkwan/wiki/Naming-Branches)
 - 📁 [Folder Structure](https://github.com/peterkwkwan/peterkwkwan/wiki/Folder-Structure)
-- 💎 [Imports / Exports](
+- 💎 [Imports / Exports](https://github.com/peterkwkwan/peterkwkwan/wiki/Imports---Exports)
 - 💅 [Styling, CSS & MUI]
 
 ------ 
