@@ -3,7 +3,7 @@ Below are some pointers on how to get familiar with our project & coding convent
 #### Coding Conventions:
 - 🏆 [Proper commits](https://github.com/peterkwkwan/peterkwkwan/wiki/Commit-Convention)
 - 🌴 [Naming branches](https://github.com/peterkwkwan/peterkwkwan/wiki/Naming-Branches)
-- 📁 [Folder Structure](
+- 📁 [Folder Structure](https://github.com/peterkwkwan/peterkwkwan/wiki/Folder-Structure)
 - 💎 [Imports / Exports](
 - 💅 [Styling, CSS & MUI]
 
