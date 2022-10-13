@@ -2,7 +2,7 @@ Steps:
 1. Make sure all your projects are in a similar folder structure
 
 ```
-bcw/
+some_name/
 ├─ .vscode/
 ├─ xxx-auth/
 ├─ xxx-auth-frontend/
